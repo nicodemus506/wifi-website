@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dexter Trapper WiFi Services</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+      height: 100vh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      color: white; text-align: center; position: relative; padding: 20px;
+    }
+    header::after {
+      content:""; position:absolute; top:0; left:0; right:0; bottom:0; background: rgba(0,0,0,0.6);
+    }
+    header h1, header p, header a {position:relative; z-index:1;}
+    header h1 {font-size: 3rem; margin-bottom: 15px;}
+    header p {font-size: 1.2rem; margin-bottom: 20px;}
+    .hero-btn {
+      background:#ffdd57; color:#333; padding:14px 28px; border-radius:30px;
+      text-decoration:none; font-weight:bold; transition:0.3s ease;
+    }
+    .hero-btn:hover {background:white; color:#1a73e8;}
+    nav {
+      background:#1a73e8; display:flex; justify-content:center; gap:20px;
+      padding:12px; position:sticky; top:0; z-index:1000;
+    }
+    nav a {color:#fff; text-decoration:none; font-weight:600; transition:0.3s;}
+    nav a:hover {color:#ffdd57;}
+    section {padding:60px 20px; max-width:1100px; margin:auto;}
+    h2 {text-align:center; color:#1a73e8; margin-bottom:30px; font-size:2rem;}
+    .services, .pricing {
+      display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:25px;
+    }
+    .card, .price-card {
+      background:white; padding:25px; border-radius:15px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1); text-align:center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover, .price-card:hover {
+      transform: translateY(-8px); box-shadow:0 10px 20px rgba(0,0,0,0.15);
+    }
+    .price-card h3 {font-size:1.5rem; margin-bottom:15px; color:#1a73e8;}
+    .price-card p {font-size:1.2rem; margin-bottom:20px; font-weight:bold;}
+    .btn {
+      display:inline-block; padding:12px 20px; background:#1a73e8; color:white;
+      text-decoration:none; border-radius:25px; font-weight:bold; transition:0.3s;
+    }
+    .btn:hover {background:#0c56c4;}
+    .contact {text-align:center; font-size:1.1rem;}
+    .contact a {color:#1a73e8; font-weight:bold; text-decoration:none;}
+    footer {background:#1a73e8; color:white; text-align:center; padding:20px; margin-top:40px;}
+    /* Simple fade-in animation */
+    .fade-in {opacity:0; transform:translateY(20px); transition:all 0.8s;}
+    .fade-in.visible {opacity:1; transform:translateY(0);}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dexter Trapper WiFi Services</h1>
+    <p>Connecting You to Fast, Reliable, Affordable Internet 🚀</p>
+    <a href="#pricing" class="hero-btn">View Packages</a>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="fade-in">
+    <h2>About Us</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      At <strong>Dexter Trapper WiFi Services</strong>, we believe everyone deserves fast and reliable internet. 
+      From homes to businesses, we provide affordable packages, quick installations, and 24/7 support. 
+      Our mission is to keep you connected — always.
+    </p>
+  </section>
+
+  <section id="services" class="fade-in">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Home WiFi Packages</h3>
+        <p>Stream, work, and stay connected with our affordable home WiFi solutions.</p>
+      </div>
+      <div class="card">
+        <h3>Business Internet</h3>
+        <p>High-speed internet tailored for small to large businesses. Stay productive always.</p>
+      </div>
+      <div class="card">
+        <h3>Installation & Support</h3>
+        <p>Professional setup with 24/7 customer support to keep you online without worries.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="fade-in">
+    <h2>Our Packages</h2>
+    <div class="pricing">
+      <div class="price-card">
+        <h3>Weekly Package</h3>
+        <p>150 KES / week</p>
+        <a href="https://wa.me/25490919376?text=Hello%20I%20want%20to%20subscribe%20to%20the%20Weekly%20WiFi%20Package" class="btn">Get Started</a>
+      </div>
+      <div class="price-card">
+        <h3>Monthly Package</h3>
+        <p>500 KES / month</p>
+        <a href="https://wa.me/25490919376?text=Hello%20I%20want%20to%20subscribe%20to%20the%20Monthly%20WiFi%20Package" class="btn">Get Started</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="fade-in">
+    <h2>Contact Us</h2>
+    <div class="contact">
+      <p><strong>Phone:</strong> <a href="tel:+254707440601">+254707440601</a></p>
+      <p><strong>Email:</strong> <a href="mailto:nicoabugah@gmail.com">nicoabugah@gmail.com</a></p>
+      <p><strong>WhatsApp:</strong> <a href="https://wa.me/25490919376">Chat with us</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Dexter Trapper WiFi Services | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Fade-in animation on scroll
+    const faders = document.querySelectorAll('.fade-in');
+    const appearOptions = { threshold: 0.2 };
+    const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      });
+    }, appearOptions);
+    faders.forEach(fader => appearOnScroll.observe(fader));
+  </script>
+</body>
+</html>
